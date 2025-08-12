@@ -765,3 +765,4 @@
 2025-08-12 ninja boost 17
 2025-08-12 ninja boost 18
 2025-08-12 ninja boost 19
+2025-08-12 ninja boost 20
