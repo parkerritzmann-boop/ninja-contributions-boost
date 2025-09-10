@@ -1124,3 +1124,4 @@
 2025-09-10 ninja boost 12
 2025-09-10 ninja boost 13
 2025-09-10 ninja boost 14
+2025-09-10 ninja boost 15
