@@ -2523,3 +2523,4 @@
 2026-01-07 ninja boost 3
 2026-01-07 ninja boost 4
 2026-01-07 ninja boost 5
+2026-01-07 ninja boost 6
