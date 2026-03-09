@@ -3272,3 +3272,4 @@
 2026-03-09 ninja boost 12
 2026-03-09 ninja boost 13
 2026-03-09 ninja boost 14
+2026-03-09 ninja boost 15
