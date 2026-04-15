@@ -3681,3 +3681,4 @@
 2026-04-15 ninja boost 5
 2026-04-15 ninja boost 6
 2026-04-15 ninja boost 7
+2026-04-15 ninja boost 8
